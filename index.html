@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Justice Quest — Death-Penalty Continuum</title>
+</head>
+<body>
+
+  <header>
+    <h1>Justice Quest</h1>
+    <p class="tagline">
+      Which concern weighs more heavily for you:
+      ensuring the worst offenders face the ultimate penalty,
+      or eliminating the possibility of executing an innocent or vulnerable person?
+    </p>
+  </header>
+
+  <!-- INTRO -->
+  <section id="introSection">
+    <h2>Why I Chose the Death Penalty</h2>
+    <p>
+      New execution methods and recent exonerations show how complex this issue is.
+      This quiz helps you explore 20 real policy choices.
+    </p>
+
+    <h3>How to Play</h3>
+    <ol>
+      <li>Read each policy statement and click your reaction.</li>
+      <li>Your answers shift your score toward using executions more or less.</li>
+      <li>See your position, an explanation, and which answers mattered most.</li>
+    </ol>
+
+    <button id="introNextBtn">Next →</button>
+    <p class="autoNote">(Or wait—game starts automatically in 30 seconds.)</p>
+  </section>
+
+  <!-- START -->
+  <section id="startSection" hidden>
+    <button id="startBtn">Begin</button>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quizSection" hidden>
+    <p id="statementText"></p>
+
+    <div id="choices">
+      <button data-value="2">Strongly Agree</button>
+      <button data-value="1">Agree</button>
+      <button data-value="-1">Disagree</button>
+      <button data-value="-2">Strongly Disagree</button>
+    </div>
+
+    <div id="progressBarWrap"><div id="progressBar"></div></div>
+  </section>
+
+  <!-- RESULT -->
+  <section id="resultSection" hidden>
+    <h2>Your Results</h2>
+    <p id="resultText"></p>
+
+    <h3>Why this reflection question?</h3>
+    <p id="whyPrompt" class="why"></p>
+
+    <p id="discussionPrompt" class="prompt"></p>
+
+    <h3>Key Answers That Shaped Your Score</h3>
+    <ol id="driverList"></ol>
+
+    <button id="restartBtn">Play Again</button>
+  </section>
+
+  <!-- FACT PANEL -->
+  <button id="factToggle">See nationwide snapshot</button>
+  <aside id="factPanel" hidden>
+    <h3>Death Penalty in the U.S. — 2025</h3>
+    <ul>
+      <li><strong>27</strong> states authorize capital punishment.</li>
+      <li><strong>3</strong> states allow firing squad (SC • UT • MS).</li>
+      <li><strong>1</strong> state carried out a nitrogen-gas execution (AL, 2024).</li>
+      <li><strong>23</strong> people exonerated from death row since 2015.</li>
+    </ul>
+  </aside>
+
+  <!-- MLA WORKS-CITED -->
+  <footer>
+    <button id="toggleCitations">Show / Hide Works Cited</button>
+    <ol id="citations" hidden>
+      <li>United States, Congress, House. <em>Death Penalty for Cop Killers Act of 2023</em>. H.R. 3153, 118th Cong., introduced 9 May 2023.</li>
+      <li>Abbott, Greg. <em>Letter to Attorney General Merrick Garland Requesting Streamlined Habeas Deadlines in Capital Cases</em>. 14 Aug. 2024.</li>
+      <li>Ohio General Assembly. <em>House Bill 136</em>. 134th General Assembly, 2021-22 sess., enacted 24 Jan. 2022.</li>
+      <li>Florida Senate. <em>Senate Bill 450</em>. 2023 sess., chapter 2023-18, enacted 20 Apr. 2023.</li>
+      <li>Tennessee General Assembly. <em>House Bill 2245</em>. 113th General Assembly, introduced 26 Jan. 2024.</li>
+      <li>California Legislature. <em>Assembly Bill 1071</em>. 2025-26 Regular Session, introduced 15 Feb. 2025.</li>
+      <li>Alabama Department of Corrections. <em>Execution by Nitrogen Hypoxia Administrative Rule</em>. Effective 16 Jan. 2024.</li>
+      <li>Death Penalty Information Center. “Young Adult Offenders and the Death Penalty.” DPIC, updated Mar. 2025.</li>
+      <li>United States, Congress. <em>Federal Death Penalty Abolition Act of 2023</em>. H.R. 1124 / S. 1143, 118th Cong., introduced 1 Feb. 2023.</li>
+      <li>United States, Congress. <em>Victims’ Families Rights Act</em>. Public Law 117-164, 29 Sept. 2023, 136 Stat. 2192.</li>
+      <li>United States, Congress. <em>Innocence Protection Act of 2004</em>. Public Law 108-405, 30 Oct. 2004, 118 Stat. 2278.</li>
+      <li>United States, Congress, House. <em>HALT Fentanyl Trafficking Act of 2025</em>. Draft bill, circulated 12 Jan. 2025.</li>
+      <li>American Bar Association. <em>Guidelines for the Appointment and Performance of Defense Counsel in Death Penalty Cases</em>. Approved Feb. 2003.</li>
+      <li>California Assembly. <em>Assembly Bill 971</em>. 1991-92 Regular Session, introduced 2 Mar. 1991.</li>
+      <li>Death Penalty Information Center. “The Death Penalty in 2023: Year-End Report.” DPIC, Dec. 2023.</li>
+      <li>Innocence Project. “Death-Row Exonerations.” Innocence Project, updated 10 Jan. 2025.</li>
+      <li>South Carolina General Assembly. <em>Senate Bill 200</em>. 124th Session, Act 43, 14 May 2021.</li>
+      <li>Ohio General Assembly. <em>Senate Bill 134</em>. 135th General Assembly, introduced 3 Mar. 2025.</li>
+      <li>Death Penalty Information Center. “Restorative Justice and the Death Penalty.” DPIC, updated July 2024.</li>
+      <li>Pennsylvania Board of Pardons. <em>Capital Case Public Hearing Procedures</em>. Revised 18 Aug. 2023.</li>
+    </ol>
+  </footer>
+
+</body>
+</html>
